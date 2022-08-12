@@ -7,6 +7,8 @@ www.groupees.com. 300 IN A 104.21.21.2
 www.groupees.com. 300 IN A 172.67.195.66
 storage.groupees.com. 300 IN A 172.67.195.66
 storage.groupees.com. 300 IN A 104.21.21.2
+trades.groupees.com. 300 IN A 104.21.21.2
+trades.groupees.com. 300 IN A 172.67.195.66
 partners.groupees.com. 61 IN CNAME srv.groupees.com.
 srv.groupees.com. 289 IN A 51.81.245.239 ; ttl is random
 staging.groupees.com. 300 IN A 51.81.245.239
